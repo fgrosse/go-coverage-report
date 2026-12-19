@@ -19,7 +19,7 @@ jobs:
       # Installs the Go and jq versions pinned in mise.toml. jq is used by the fake gh
       # binary in the integration tests of github-action.sh.
       - name: Set up tools
-        uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5.6.0
+        uses: jdx/mise-action@ea69a564b0fc6275e517b0f8e00bb1c5cb3cbedd # v5.6.1
         with:
           install_args: "go jq"
 
@@ -61,7 +61,7 @@ jobs:
         uses: actions/checkout@v7
 
       - name: Set up tools
-        uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5.6.0
+        uses: jdx/mise-action@ea69a564b0fc6275e517b0f8e00bb1c5cb3cbedd # v5.6.1
         with:
           install_args: "go"
 
